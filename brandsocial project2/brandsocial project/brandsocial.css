@@ -1,0 +1,395 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color:#171717;
+}
+.navbar{
+    display: flex;
+    margin: auto;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+}
+.logo{
+    font-size:35px;
+    font-weight:700;
+    background: linear-gradient(
+        90deg,
+        #70458f,
+        #e99583
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.logo span{
+     color: #e99583;
+}                
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+.nav-links a{
+    text-decoration: none;
+    color: #f2a086;
+    font-size: 17px;
+    transition: 3s;
+}
+.nav-links a:hover{
+    color: white;
+}
+
+/* section1 */
+#section1{
+    color: white;
+    min-height: 600px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 78px;
+
+}
+.hero-content{
+    width: 48%;
+}
+.badge{
+    display: inline-block;
+    background-color: black;
+    color: #ee9884;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+.hero-content h1{
+    color: white;
+    font-size: 38px;
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+.hero-content h2{
+    color: #ee9884;
+    font-size: 38px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+.hero-content p{
+    color: #c7c7c7;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+.hero-content button{
+    border: none;
+    padding: 15px 45px;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #7650a0, #ee9884);
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+.hero-image{
+    width: 48;
+    display: flex;
+    justify-content: center;
+}
+.hero-image img{
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+}
+
+
+/* SECTION 2 */
+#section2{
+    padding: 80px 78px;
+    background: #1c1c1c;
+}
+
+#section2 h2{
+    text-align: center;
+    color: white;
+    font-size: 36px;
+    line-height: 1.2;
+    margin-bottom: 100px;
+}
+
+#section2 h2 span{
+    color: #ee9884;
+}
+
+.benefits{
+    display: flex;
+    justify-content: space-between;
+}
+
+.benefit{
+    width: 20%;
+    min-height: 175px;
+    border-left: 2px solid #7650a0;
+    padding-left: 13px;
+}
+
+.benefit i{
+    color: #7650a0;
+    font-size: 32px;
+    display: block;
+    margin-bottom: 25px;
+}
+
+.benefit p{
+    color: #7650a0;
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+.benefit p span{
+    color: #ee9884;
+}
+
+/* section 3 */
+#section3{
+    padding: 70px 38px;
+    background-color: #171717;
+    text-align: center;
+}
+.feature-badge{
+    display: inline-block;
+    background-color:#3a3333 ;
+    color: #dddddd;
+    padding:4px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+#section3 h2{
+    color:white;
+    text-align: center;
+    font-size: 24px;
+    margin-top: 8px;
+    margin-bottom: 22px;
+}
+#section3 span{
+    color:#ee9884;
+}
+.feature-container{
+    display: flex;
+    gap: 8px;
+}
+.feature-card{
+    flex: 1;
+    min-height: 178px;
+
+    border: 1px solid #a86f68;
+    border-radius: 6px;
+    text-align: left;
+    padding: 20px 18px;
+}
+.feature-card i{
+    color: #bcbcbc;
+    font-size: 27px;
+    display: block;
+    margin-bottom: 14px;
+}
+
+.feature-card h3{
+    color: #8652b8;
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+.feature-card p{
+    color: #bcbcbc;
+    font-size: 11px;
+    line-height: 1.45;
+}
+
+/* Section 4 */
+#section4{
+    background: #1c1c1c;
+    padding: 70px 45px 90px;
+    text-align: center;
+}
+
+
+/* Small Testimonials Badge */
+.testimonial-badge{
+    display: inline-block;
+    background: #3b3333;
+    color: #eeeeee;
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+
+/* Main Heading */
+#section4 h2{
+    color: white;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.25;
+    margin-top: 8px;
+    margin-bottom: 55px;
+}
+
+#section4 h2 span{
+    color: #ee9884;
+}
+
+
+/* Three Columns */
+.testimonial-container{
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+    text-align: left;
+}
+
+
+/* Each Column */
+.testimonial-column{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+
+/* Testimonial Card */
+.testimonial-card{
+    position: relative;
+    background: #292929;
+    border-radius: 7px;
+    padding: 14px;
+}
+
+
+/* User Information */
+.user-info{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+/* Profile Image */
+.user-info img{
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+/* Name */
+.user-info h3{
+    color: #8652b8;
+    font-size: 12px;
+    margin: 0 0 3px;
+}
+
+
+/* Job */
+.user-info p{
+    color: #999999;
+    font-size: 9px;
+    margin: 0;
+}
+
+
+/* Quote */
+.quote{
+    position: absolute;
+    top: 15px;
+    right: 15px;
+
+    color: #00cfcf;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+
+/* Review */
+.review{
+    color: #a9a9a9;
+    font-size: 11px;
+    line-height: 1.5;
+    margin-top: 25px;
+    margin-bottom: 0;
+}
+
+/* section 5- footer */
+#section5{
+     background: #1c1c1c;
+    padding: 70px 10% 30px;
+    color: white;
+}
+/* Top footer */
+.footer-top{
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/* logo */
+.footer-logo{
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+/* navigation */
+.footer-nav {
+    display: flex;
+    gap: 22px;
+    justify-content: space-between;
+}
+.footer-nav a {
+    color: #dddddd;
+    text-decoration: none;
+    font-size: 13px;
+}
+.footer-nav a:hover {
+    color: #ee9884;
+}
+/* BOTTOM FOOTER */
+.footer-bottom {
+    margin-top: 80px;
+    text-align: center;
+}
+
+
+/* Privacy + Terms */
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.footer-links a {
+    color: #dddddd;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+
+.footer-links a:hover {
+    color: #ee9884;
+}
+/* horizontal line */
+.footer-bottom hr {
+    border: none;
+    border-top: 1px solid #777777;
+
+    margin: 8px 0 28px;
+}
+/* Copyright */
+.footer-bottom p {
+    color: #aaaaaa;
+    font-size: 10px;
+    margin: 0;
+}

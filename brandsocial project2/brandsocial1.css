@@ -1,0 +1,276 @@
+/* header */
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    background: transparent;
+}
+nav{
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding: 15px 50px;
+}
+/* logo */
+.logo{
+    color:#78518f;
+    font-size: 40px;
+    font-weight: 500;
+}
+.logo {
+    background: linear-gradient(to right, #70509a, #d47d8e, #f59a7d);
+    
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.blog-logo:hover {
+    -webkit-text-stroke: none;
+}
+.logo span:first-child {
+    color: #78518f;
+}
+.logo span:last-child {
+    color: #e88d7e;
+}
+ul{
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+/* links */
+ul li a{
+    color: #ee9884;
+    text-decoration: none;
+    font-size: 20px;
+}
+ul li a:hover{
+    color: #ee9884;
+}
+#section2{
+    height: 500px;
+    background-image: url("images/Rectangle 27.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+#section2 h1 span {
+    color: #ee9884;
+    font-family: 50px;
+}
+.hero-content{
+    text-align: center;
+    padding-top: 200px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#section2 h1{
+    color: white;
+    font-size: 50px;
+    font-weight: 400;
+    margin:0 ;
+    
+}
+#section2 p{
+    color: white;
+    font-size: 25px;
+}
+
+
+/*  Section 3- Blog posts */
+
+* {
+    box-sizing: border-box;
+}
+
+
+#section3 {
+    background-color: #1c1c1c;
+    padding: 50px 1% 70px;
+}
+
+
+/* Blog Logo */
+
+.blog-logo {
+    font-size: 40px;
+    font-weight: 500;
+    margin: 0 0 45px;
+}
+
+.blog-logo span:first-child {
+    color: #78518f;
+}
+
+.blog-logo span:last-child {
+    color: #e88d7e;
+}
+
+
+/* Blog Cards Container */
+
+.blog-container {
+     display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+
+/* Individual Card */
+
+.blog-card {
+    width: 100%;
+}
+
+
+/* Main Blog Image */
+
+.blog-card > img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+
+
+/* Date */
+
+.blog-card .date {
+    color: #dddddd;
+    font-size: 9px;
+    margin: 15px 20px;
+    padding: 5px 45px;
+}
+
+
+/* Blog Title */
+
+.blog-card h3 {
+    color: white;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.5;
+    margin: 15px 20px;
+    padding: 5px 45px;
+}
+
+
+/* Author */
+
+.author {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px 20px;
+    padding:5px 45px ;
+}
+
+
+/* Author Image */
+
+.author img {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+/* Author Name */
+
+.author h4 {
+    color: #e88d7e;
+    font-size: 16px;
+    margin: 0 0 2px;
+}
+
+.author h4 span {
+    color: #78518f;
+}
+
+
+/* Author Job */
+
+.author p {
+    color: #dddddd;
+    font-size: 9px;
+    margin: 0;
+}
+
+
+
+/* section 5- footer */
+#section5{
+     background: #1c1c1c;
+    padding: 70px 10% 30px;
+    color: white;
+}
+/* Top footer */
+.footer-top{
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/* logo */
+.footer-logo{
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+/* navigation */
+.footer-nav {
+    display: flex;
+    gap: 22px;
+    justify-content: space-between;
+}
+.footer-nav a {
+    color: #dddddd;
+    text-decoration: none;
+    font-size: 20px;
+}
+.footer-nav a:hover {
+    color: #ee9884;
+}
+/* BOTTOM FOOTER */
+.footer-bottom {
+    margin-top: 80px;
+    text-align: center;
+}
+
+
+/* Privacy + Terms */
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.footer-links a {
+    color: #dddddd;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+
+.footer-links a:hover {
+    color: #ee9884;
+}
+/* horizontal line */
+.footer-bottom hr {
+    border: none;
+    border-top: 1px solid #777777;
+
+    margin: 8px 0 28px;
+}
+/* Copyright */
+.footer-bottom p {
+    color: #aaaaaa;
+    font-size: 15px;
+    margin: 0;
+}
